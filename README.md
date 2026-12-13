@@ -1,7 +1,6 @@
 <div align="center">
 
-<i<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:171334,100:6c5fd6&height=240&section=header&text=Indigo%20Brain%20Box&fontColor=f4f2fb&fontSize=60&fontAlignY=38&desc=Something%20is%20growing%20in%20the%20dark.&descSize=20&descAlignY=58&animation=twinkling" alt="Indigo Brain Box" width="100%" />
-
+<img src="public/readme-banner.svg" alt="Indigo Brain Box" width="100%" />
 <br />
 
 ![Status](https://img.shields.io/badge/status-in_the_light-6c5fd6?style=for-the-badge&labelColor=171334)
