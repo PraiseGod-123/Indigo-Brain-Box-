@@ -4,7 +4,7 @@
 
 <br />
 
-![Status](https://img.shields.io/badge/status-in_the_dark-6c5fd6?style=for-the-badge&labelColor=171334)
+![Status](https://img.shields.io/badge/status-in_the_light-6c5fd6?style=for-the-badge&labelColor=171334)
 ![Reach](https://img.shields.io/badge/reach-everywhere-c3bcf5?style=for-the-badge&labelColor=171334)
 ![Doors](https://img.shields.io/badge/doors-opening_soon-9fe1cb?style=for-the-badge&labelColor=171334)
 
