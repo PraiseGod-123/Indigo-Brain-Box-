@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src=".github/assets/banner.svg" alt="Indigo Brain Box" width="100%" />
+<i<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:171334,100:6c5fd6&height=240&section=header&text=Indigo%20Brain%20Box&fontColor=f4f2fb&fontSize=60&fontAlignY=38&desc=Something%20is%20growing%20in%20the%20dark.&descSize=20&descAlignY=58&animation=twinkling" alt="Indigo Brain Box" width="100%" />
 
 <br />
 
@@ -157,5 +157,7 @@ src/
 
 <sub>✦ &nbsp; Built in the dark, for the bold &nbsp; ✦</sub> <br />
 <sub>© 2026 Indigo Brain Box. All rights reserved.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6c5fd6,50:171334,100:000000&height=120&section=footer" width="100%" />
 
 </div>
