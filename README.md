@@ -1,6 +1,7 @@
 <div align="center">
 
 <img src="public/readme-banner.svg" alt="Indigo Brain Box" width="100%" />
+
 <br />
 
 ![Status](https://img.shields.io/badge/status-in_the_light-6c5fd6?style=for-the-badge&labelColor=171334)
@@ -9,7 +10,7 @@
 
 <br />
 
-<i>Every great thing started as a thought nobody else could see.</i>
+<i>Every great thing began as a small light only one person could see.</i>
 
 </div>
 
@@ -17,9 +18,9 @@
 
 ## <img src="https://api.iconify.design/tabler/zoom-question.svg?color=%236c5fd6" width="26" align="top" /> &nbsp;The riddle
 
-> I am born from a question you haven't asked yet. <br />
-> I grow quietly, in the dark. <br />
-> I see the road before you walk it. <br />
+> I arrive in a flash, yet I can last a lifetime. <br />
+> One of me can light a room; enough of me can light the world. <br />
+> I belong to you the moment you notice me. <br />
 > I care where you're going, never where you're from. <br />
 >
 > **What am I?**
@@ -41,7 +42,7 @@
 <td align="center" width="25%"><br /><img src="https://api.iconify.design/tabler/box.svg?color=%236c5fd6" width="44" /><br /><br /><sub><b>BOX</b></sub><br /><br /></td>
 <td align="center" width="25%"><br /><img src="https://api.iconify.design/tabler/world.svg?color=%236c5fd6" width="44" /><br /><br /><sub><b>WORLD</b></sub><br /><br /></td>
 <td align="center" width="25%"><br /><img src="https://api.iconify.design/tabler/key.svg?color=%236c5fd6" width="44" /><br /><br /><sub><b>KEY</b></sub><br /><br /></td>
-<td align="center" width="25%"><br /><img src="https://api.iconify.design/tabler/moon-stars.svg?color=%236c5fd6" width="44" /><br /><br /><sub><b>NIGHT</b></sub><br /><br /></td>
+<td align="center" width="25%"><br /><img src="https://api.iconify.design/tabler/sun.svg?color=%236c5fd6" width="44" /><br /><br /><sub><b>DAWN</b></sub><br /><br /></td>
 </tr>
 </table>
 
@@ -154,9 +155,7 @@ src/
 
 <div align="center">
 
-<sub>✦ &nbsp; Built in the dark, for the bold &nbsp; ✦</sub> <br />
+<sub>✦ &nbsp; Built in the light, for the bold &nbsp; ✦</sub> <br />
 <sub>© 2026 Indigo Brain Box. All rights reserved.</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6c5fd6,50:171334,100:000000&height=120&section=footer" width="100%" />
 
 </div>
