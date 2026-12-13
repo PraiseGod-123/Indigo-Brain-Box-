@@ -1,16 +1,72 @@
-# React + Vite
+# Indigo Brain Box
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Indigo helps people discover business ideas matched to their interests and turns them into a step-by-step roadmap with real numbers.
 
-Currently, two official plugins are available:
+## Tech stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Frontend:** React 19 + Vite 8 + React Router 7
+- **Backend:** _to be decided in Step 2_
 
-## React Compiler
+## Getting started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+npm run dev      # start the dev server at http://localhost:5173
+npm run build    # production build into dist/
+npm run preview  # preview the production build
+npm run lint     # check the code
+```
 
-## Expanding the ESLint configuration
+## Project structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+public/            static files (favicon, images)
+src/
+  config/site.js   site-wide settings: contact email, social links, founder info
+  lib/api.js       service layer; backend calls get plugged in here (Steps 2 & 3)
+  components/      shared pieces: Navbar, Footer, Logo, StarField, AuthLayout, ...
+  pages/           one file per public route
+  index.css        design tokens, responsive layout classes, buttons, form fields
+  app/             the logged-in app (everything under /app)
+    AppLayout.jsx  sidebar + top bar shell
+    app.css        app styles
+    components/    Sidebar, IdeaCard, shared UI pieces
+    data/          idea library, Indigo's matching logic, roadmap template, money maths, menu
+    store/         app data (saved in the browser until the backend is connected)
+    pages/         one file per app screen
+```
+
+The app currently saves data in the browser (localStorage). Steps 2 and 3 move it to the backend;
+Step 7 replaces `src/app/data/indigo.js` with a real AI call.
+
+## Routes
+
+| Path                                            | Page                                           |
+| ----------------------------------------------- | ---------------------------------------------- |
+| `/`                                             | Home                                           |
+| `/about`                                        | About + founder                                |
+| `/explore`                                      | Explore ideas                                  |
+| `/how-it-works`                                 | How it works                                   |
+| `/pricing`                                      | Pricing                                        |
+| `/blog`                                         | Blog                                           |
+| `/contact`                                      | Contact                                        |
+| `/privacy`, `/terms`                            | Legal (drafts)                                 |
+| `/login`, `/signup`, `/forgot-password`         | Auth (no navbar/footer)                        |
+| anything else                                   | 404                                            |
+| `/app`                                          | Main app (after login): dashboard              |
+| `/app/chat`                                     | Chat with Indigo (idea suggestions)            |
+| `/app/ideas`                                    | Idea Box: saved, in progress, used             |
+| `/app/roadmaps`                                 | Step-by-step launch plan per idea              |
+| `/app/validate`                                 | Readiness check for an idea                    |
+| `/app/estimate`                                 | Startup cost, profit and break-even calculator |
+| `/app/business-plan`                            | Editable business plan, printable to PDF       |
+| `/app/marketing`                                | Name ideas, social posts, launch checklist     |
+| `/app/funding`                                  | Funding options and investor readiness         |
+| `/app/learn`                                    | Short guides                                   |
+| `/app/profile`, `/app/billing`, `/app/settings` | Account                                        |
+
+## Before launch
+
+- Fill in `src/config/site.js` (contact email, social links, founder bio). Empty social links stay hidden.
+- Put images in `public/`: `about-hero.jpg`, `coverup.jpg`, `hero.png`.
+- Have the Privacy Policy and Terms reviewed by a lawyer.
