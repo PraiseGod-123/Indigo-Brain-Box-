@@ -28,7 +28,7 @@ export default function IdeaBox() {
       <>
         <PageHead title="Idea Box" subtitle="Every idea you save lands here. Keep it for later, start building it, or mark it as used." />
         <EmptyState
-          icon="ti-bulb"
+          scene="sleep"
           title="Your Idea Box is empty"
           text="Chat with Indigo about what you enjoy, then tap “Save idea” on anything you like."
           action={<Link to="/app/chat" className="btn btn-primary"><i className="ti ti-message-chatbot" aria-hidden="true"></i> Chat with Indigo</Link>}

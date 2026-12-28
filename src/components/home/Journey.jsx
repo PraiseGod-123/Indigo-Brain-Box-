@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import Icon from './Icon';
+import IndigoIcon from '../brand/IndigoIcon';
 import {
   steps,
-  stepIcons,
   ideaBoxPreview,
   validationPreview,
   demoCurrencies,
@@ -10,6 +10,9 @@ import {
   roadmapPreview,
   growPreview,
 } from './homeData';
+
+// The 3D icon for each step.
+const STEP_ICON = { find: 'sprout', keep: 'ideabox', test: 'validate', count: 'estimate', plan: 'roadmap', grow: 'bloom' };
 
 const arrow = ['M5 12l14 0', 'M13 18l6 -6', 'M13 6l6 6'];
 
@@ -131,7 +134,7 @@ function GrowPreview() {
     <div className="hm-grow-grid">
       {growPreview.map((g) => (
         <div key={g.title} className="hm-money">
-          <Icon paths={g.icon} size={26} color="#9fe1cb" />
+          <IndigoIcon name={g.title.toLowerCase()} size={56} />
           <div className="hm-preview-title" style={{ marginTop: 12 }}>{g.title}</div>
           <p className="hm-grow-text">{g.text}</p>
         </div>
@@ -157,9 +160,13 @@ export default function Journey({ showHeading = true }) {
 
   return (
     <section id="how-it-works" className={showHeading ? 'hm-section' : 'hm-section hm-section-tight'}>
-      <p className="hm-kicker hm-center">How it works</p>
-      <h2 className="hm-h2 hm-center">From first idea to opening day</h2>
-      <p className="hm-sub hm-center">Six steps, from "I don't know what to start" to "I'm ready". Click a step to see it.</p>
+      {showHeading && (
+        <>
+          <p className="hm-kicker hm-center">How it works</p>
+          <h2 className="hm-h2 hm-center">From first idea to opening day</h2>
+          <p className="hm-sub hm-center">Six steps, from "I don't know what to start" to "I'm ready". Click a step to see it.</p>
+        </>
+      )}
 
       <div className="hm-beam" aria-hidden="true" />
       <div role="tablist" aria-label="The six steps" className="hm-tabs">
@@ -175,7 +182,7 @@ export default function Journey({ showHeading = true }) {
             onClick={() => setActive(i)}
           >
             <span className="hm-tab-icon">
-              <Icon paths={stepIcons[s.id]} size={26} />
+              <IndigoIcon name={STEP_ICON[s.id]} size={46} />
             </span>
             <span className="hm-tab-step">Step {i + 1}</span>
             <span className="hm-tab-title">{s.title}</span>

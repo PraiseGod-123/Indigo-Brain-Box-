@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { useAppStore, PLAN_LIMITS, IDEA_LIMIT_RESETS_MONTHLY } from '../store/context';
 import { askIndigo, starterPrompts } from '../data/indigo';
 import IdeaCard from '../components/IdeaCard';
+import Mascot from '../../components/brand/Mascot';
 
 export default function Chat() {
   const { chat, chatMeta, profile, ideas, usage, plan, addChatMessage, saveIdea, clearChat } = useAppStore();
@@ -141,7 +142,7 @@ export default function Chat() {
 
           {thinking && (
             <div className="msg msg-indigo">
-              <div className="avatar" aria-hidden="true"><i className="ti ti-sparkles"></i></div>
+              <Mascot scene="think" size={44} style={{ flex: 'none' }} />
               <div className="msg-bubble typing" aria-label="Indigo is thinking"><span></span><span></span><span></span></div>
             </div>
           )}

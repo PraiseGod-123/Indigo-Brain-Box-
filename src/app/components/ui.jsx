@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import Mascot from '../../components/brand/Mascot';
 
 export function PageHead({ title, subtitle, actions }) {
   return (
@@ -12,10 +13,10 @@ export function PageHead({ title, subtitle, actions }) {
   );
 }
 
-export function EmptyState({ icon = 'ti-bulb', title, text, action }) {
+export function EmptyState({ icon = 'ti-bulb', scene, title, text, action }) {
   return (
     <div className="empty">
-      <i className={`ti ${icon}`} aria-hidden="true"></i>
+      {scene ? <Mascot scene={scene} size={150} style={{ margin: '0 auto 8px' }} /> : <i className={`ti ${icon}`} aria-hidden="true"></i>}
       <h2>{title}</h2>
       {text && <p>{text}</p>}
       {action}
@@ -26,7 +27,7 @@ export function EmptyState({ icon = 'ti-bulb', title, text, action }) {
 export function NeedAnIdea({ tool }) {
   return (
     <EmptyState
-      icon="ti-bulb"
+      scene="think"
       title="Save an idea first"
       text={`${tool} works on ideas from your Idea Box. Chat with Indigo to find one you like, then save it.`}
       action={

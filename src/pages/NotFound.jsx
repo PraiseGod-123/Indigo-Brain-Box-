@@ -1,11 +1,13 @@
 import { Link } from 'react-router-dom';
 import StarField from '../components/StarField';
+import Mascot from '../components/brand/Mascot';
 
 export default function NotFound() {
   return (
     <section style={styles.section}>
       <StarField count={14} />
       <div style={styles.content}>
+        <Mascot scene="lost" size={200} label="The Indigo seed, looking lost" style={{ margin: '0 auto 12px' }} />
         <div style={styles.code}>404</div>
         <h1 style={styles.title}>This idea doesn't exist… yet</h1>
         <p style={styles.text}>The page you're looking for has drifted off into space.</p>
