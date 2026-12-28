@@ -109,6 +109,19 @@ button {
   perspective: 1200px;
 }
 
+.snap-section-hero {
+  min-height: calc(100vh - 67px);
+  min-height: calc(100svh - 67px);
+  justify-content: flex-start;
+}
+
+.snap-section-hero > section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
 /* ---------- Star field ---------- */
 .star-field {
   position: absolute;
