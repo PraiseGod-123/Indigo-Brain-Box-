@@ -1,13 +1,13 @@
 import { useLayoutEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import SeedScene from './SeedScene';
+import BrainScene from './BrainScene';
 import './seedHero.css';
 
 // The artwork is drawn on a 1440 × 900 stage. These are the points we frame it by.
 const STAGE_W = 1440;
 const FLOWER_X = 1030;
 const CROP_TOP = 110;
-const CROP_H = 680;
+const CROP_H = 700;
 const WIDE = 1100;
 
 export default function HomeHero() {
@@ -44,7 +44,7 @@ export default function HomeHero() {
             className="sh-stage"
             style={{ width: STAGE_W, transform: `translate(${frame.x}px, ${frame.y}px) scale(${frame.k})` }}
           >
-            <SeedScene />
+            <BrainScene />
           </div>
         )}
       </div>

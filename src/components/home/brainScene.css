@@ -1,0 +1,17 @@
+/* ---------- Home hero: the seed, the brain of roots, the rose ---------- */
+.bs-layer { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+.bs-stars span { position: absolute; border-radius: 50%; background: #e8e4ff; animation: bs-twinkle 4s ease-in-out infinite; }
+.bs-seed { position: absolute; z-index: 7; width: 16px; height: 16px; margin: -8px 0 0 -8px; border-radius: 50%; background: radial-gradient(circle at 38% 32%, #fffdf6, #f3e3bb 55%, #c79f63); box-shadow: 0 0 22px 8px rgba(232, 217, 176, 0.7); }
+.bs-rose { position: absolute; z-index: 4; pointer-events: none; }
+.bs-orbiter { position: absolute; left: 0; top: 0; }
+.bs-chip { display: flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: rgba(23, 19, 52, 0.92); border: 1px solid rgba(195, 188, 245, 0.28); font-size: 14px; color: #e2dff3; white-space: nowrap; box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45); transform: translate(-50%, -50%); opacity: 0; }
+.bs-chip i { width: 7px; height: 7px; border-radius: 50%; }
+.bs-moon { display: block; width: 5px; height: 5px; margin: -2.5px 0 0 -2.5px; border-radius: 50%; background: #ece9ff; box-shadow: 0 0 8px #c3bcf5; opacity: 0; }
+.bs-comet { display: block; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; background: #fff; box-shadow: 0 0 18px 6px rgba(255, 255, 255, 0.85), 0 0 46px 16px rgba(195, 188, 245, 0.6); }
+
+@keyframes bs-twinkle { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .bs-stars span { animation: none; }
+  .bs-moon { opacity: 1; }
+}
